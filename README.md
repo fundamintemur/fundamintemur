@@ -1,7 +1,7 @@
 <h1 align="center"> 👋Hi I'm Funda Mintemur</h1>
-<h3 align="center">Ben bir front-end geliştiricisiyim, web dünyasında kullanıcıların etkileşimde bulunduğu her pikseli tasarlayarak, görselliği ve işlevselliği mükemmel bir şekilde birleştiriyorum.</h3>
+<h3 align="center">C#, ASP.NET Core, .NET MVC, Web API, Entity Framework, MSSQL ve React/TypeScript ile web uygulamaları geliştiriyorum.</h3>
 
-C#, ASP.NET Core, .NET MVC, Web API, Entity Framework, MSSQL ve React/TypeScript ile web uygulamaları geliştiriyorum.
+
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=fundamintemur&label=Profile%20views&color=0e75b6&style=flat" alt="fundamintemur" /> </p>
